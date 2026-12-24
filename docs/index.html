@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quina IA triar? Preferències i energia de 44 models</title>
+<meta name="description" content="Què prefereixen les persones quan comparen respostes de dos models d'IA, i quina energia hi ha al darrere. Dades de ComparIA, octubre-novembre de 2026.">
+<link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+<a class="salta" href="#contingut">Salta al contingut</a>
+
+<header class="capcalera">
+  <p class="estat">Esborrany del dia 1 · gràfics encara sense interacció</p>
+  <h1>Quina IA triar? Gastar més energia no garanteix agradar més</h1>
+  <p class="entrada">A la plataforma ComparIA, els participants reben dues respostes de models d’IA sense saber quins són i diuen quina prefereixen. Això és el que en podem aprendre abans de triar-ne un.</p>
+  <dl class="xifres">
+    <div><dt>Comparacions</dt><dd data-xifra="converses">–</dd></div>
+    <div><dt>Models</dt><dd data-xifra="models">–</dd></div>
+    <div><dt>Període</dt><dd>5 oct. – 2 nov. 2026</dd></div>
+  </dl>
+</header>
+
+<main id="contingut">
+  <section aria-labelledby="t0">
+    <h2 id="t0">Per què ho volia saber</h2>
+    <p>A la feina programo amb Claude Opus, perquè el considero el més potent. Al mòbil faig servir Gemini, per comoditat. Volia contrastar aquests criteris amb el que prefereixen altres persones i decidir tres coses: si em cal sempre el model més potent, si he de canviar segons el tema i si la rapidesa ha de pesar en la tria.</p>
+  </section>
+
+  <section aria-labelledby="t1">
+    <h2 id="t1">Cap model arrasa: el primer es queda en <span data-text="maxim">–</span> punts de 100</h2>
+    <p>L’<strong>índex de preferència</strong> va de 0 a 100: cada victòria suma un punt i cada empat, mig. Un 50 vol dir que el model queda igual que els rivals que li han tocat. El primer model arriba a <b data-text="maxim">–</b> i l’últim, a <b data-text="minim">–</b>. Més d’una de cada tres comparacions acaba en empat.</p>
+    <figure>
+      <figcaption>Com acaben 100 comparacions</figcaption>
+      <div id="g-empats" class="grafic"></div>
+    </figure>
+    <figure>
+      <figcaption>Índex de preferència per model <span>La línia mostra el marge d’error del 95%. En blau, els models que superen el 50 amb tot el marge</span></figcaption>
+      <div id="g-index" class="grafic"></div>
+    </figure>
+  </section>
+
+  <section aria-labelledby="t2">
+    <h2 id="t2">No hem trobat models especialistes: el tema gairebé no canvia res</h2>
+    <p>Esperàvem que un mateix model agradés més en ciència que en cuina, per exemple. Entre el seu millor tema i el pitjor, un model típic varia <b data-text="rang_observat">–</b> punts. Si barregéssim els temes a l’atzar, en variaria <b data-text="rang_atzar">–</b>: pràcticament el mateix.</p>
+    <figure>
+      <figcaption>Diferència respecte de l’índex general de cada model, en punts <span>Cada punt gris és un model; en color, el model triat</span></figcaption>
+      <label class="control">Model <select id="tria-model"></select></label>
+      <div id="g-temes" class="grafic"></div>
+    </figure>
+  </section>
+
+  <section aria-labelledby="t3">
+    <h2 id="t3">Respondre abans no fa guanyar vots</h2>
+    <p>La nostra hipòtesi era que la resposta que comença abans guanyaria més de la meitat de les vegades. Passa el contrari, per poc: guanya el <b data-text="rapid">–</b>. Si comparem models igual de valorats, el resultat s’acosta a la meitat: <b data-text="rapid_igual">–</b>.</p>
+    <figure>
+      <figcaption>Victòries del model que comença abans, segons quant s’avança <span>Només comparacions amb un guanyador. En blau, les franges on el marge d’error del 95% no arriba al 50%</span></figcaption>
+      <div id="g-rapidesa" class="grafic"></div>
+    </figure>
+  </section>
+
+  <section aria-labelledby="t4">
+    <h2 id="t4">Un model pot gastar <span data-text="rao">–</span> vegades més que un altre i agradar menys</h2>
+    <p>És el cas de Kimi K3 davant de Gemma 4 26B. Els <span data-text="n_eficients">–</span> models en blau són els més eficients: cap altre agrada més gastant el mateix o menys. Passar de Mistral Medium 3.5 a Claude Opus 5.5 multiplica l’energia estimada per <b data-text="salt_energia">–</b> i suma <b data-text="salt_index">–</b> punts d’índex, una diferència que cau dins del marge d’error.</p>
+    <figure>
+      <figcaption>Preferència i energia estimada per 1.000 tokens <span>Escala logarítmica: cada marca és unes tres vegades l’anterior</span></figcaption>
+      <div id="g-energia" class="grafic"></div>
+    </figure>
+    <p class="nota">L’energia és una estimació de ComparIA, no una mesura. Assigna una taxa fixa a cada model, i alguns models comparteixen la mateixa. Tractem com a iguals les taxes que difereixen menys d’un 5%.</p>
+  </section>
+
+  <section aria-labelledby="t5">
+    <h2 id="t5">I jo, què en faré?</h2>
+    <p>Provar Mistral. No m’esperava que quedés tan a prop de Claude Opus amb molta menys energia estimada. Que la rapidesa no doni vots no m’ha sorprès: jo també prefereixo la qualitat a la immediatesa.</p>
+    <p>Però no canviaré de model només per aquestes dades. Inclouen Claude Opus 5.5, no el 5.6 que faig servir, i no separen les converses de programació. Primer el provaré amb les meves tasques.</p>
+  </section>
+</main>
+
+<footer>
+  <h2>Què no diuen aquestes dades</h2>
+  <ul>
+    <li>Mesuren què agrada, no si la resposta és correcta.</li>
+    <li>Són de participants voluntaris i gairebé totes en francès: no representen tothom.</li>
+    <li>No recullen el gènere dels participants, de manera que no podem saber si les preferències hi canvien.</li>
+  </ul>
+  <p>Font: <a href="https://huggingface.co/datasets/ministere-culture/comparia-fr-arena">ComparIA</a>, Ministère de la Culture (França), llicències Etalab 2.0 i CC BY 4.0. Dades seleccionades, enriquides i resumides per a aquest projecte. Treball de l’assignatura Visualització de Dades, UOC.</p>
+</footer>
+
+<div id="error" role="alert" hidden></div>
+<script src="lib/d3.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

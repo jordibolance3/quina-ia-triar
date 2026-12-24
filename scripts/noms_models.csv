@@ -1,0 +1,31 @@
+model_id,nom
+claude-opus-5.5,Claude Opus 5.5
+claude-sonnet-5-5,Claude Sonnet 5.5
+claude-haiku-5-5,Claude Haiku 5.5
+muse-spark-1-3,Muse Spark 1.3
+muse-spark-1-2,Muse Spark 1.2
+muse-glimmer-30b,Muse Glimmer 30B
+gemini-3-7-flash,Gemini 3.7 Flash
+gemini-3-8-flash,Gemini 3.8 Flash
+mistral-large-4-0,Mistral Large 4.0
+deepseek-v4-pro-0813,DeepSeek V4 Pro (0813)
+deepseek-v4-1-flash,DeepSeek V4.1 Flash
+deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash (1017)
+inkling,Inkling
+inkling-small,Inkling Small
+nemotron-3-5-super-vl,Nemotron 3.5 Super VL
+nemotron-3-5-lightning,Nemotron 3.5 Lightning
+mimo-v2-6-flash,MiMo V2.6 Flash
+mimo-v2-6-pro,MiMo V2.6 Pro
+qwen3-8-flash,Qwen3.8 Flash
+qwen-3-8-27b,Qwen3.8 27B
+Qwen3-8-2-4T-A95B,Qwen3.8 2.4T A95B
+glm-5-3-flash,GLM 5.3 Flash
+glm-5-3,GLM 5.3
+openai/gpt-6.1-sol,GPT 6.1 Sol
+gpt-6-sol,GPT 6 Sol
+gpt-6-luna,GPT 6 Luna
+kimi-k3-1-pro,Kimi K3.1 Pro
+minimax-m3-1-flash,MiniMax M3.1 Flash
+command-a-plus,Command A Plus
+apertus-v1-5-70b,Apertus v1.5 70B
